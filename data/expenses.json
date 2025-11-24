@@ -1,0 +1,30 @@
+[
+    {
+        "id": "6924748c27084",
+        "description": "salida con mi novia",
+        "amount": 80000,
+        "category": "Comida",
+        "date": "2025-11-24"
+    },
+    {
+        "id": "6924749f81911",
+        "description": "salio con mama",
+        "amount": 20000,
+        "category": "Transporte",
+        "date": "2025-11-24"
+    },
+    {
+        "id": "692475bca8c1a",
+        "description": "tatuaje",
+        "amount": 400000,
+        "category": "Ocio",
+        "date": "2025-11-24"
+    },
+    {
+        "id": "692475d5a79ad",
+        "description": "barberia",
+        "amount": 20000,
+        "category": "Salud",
+        "date": "2025-11-23"
+    }
+]
